@@ -1,6 +1,6 @@
 
 
-name: OpinAi Tests
+name: OpenAi Tests
 
 on:
   pull_request:
