@@ -1,6 +1,6 @@
 
 
-name: Run Tests
+name: OpinAi Tests
 
 on:
   pull_request:
